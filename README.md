@@ -1,4 +1,4 @@
-# pass-gen-python
+# pass-gen
 A Python script for generating secure passwords
 
 Inspiration:
